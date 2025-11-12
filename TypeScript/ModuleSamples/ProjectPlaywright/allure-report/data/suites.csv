@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6503","handle dropdown","chromium","Mon Nov 03 19:34:15 WSST 2025","failed","Mon Nov 03 19:34:21 WSST 2025","Checbox test","Checkbox.spec.ts","",""
+"","12843","Checkbox action and verify","MobileChrome","Mon Nov 03 19:34:20 WSST 2025","passed","Mon Nov 03 19:34:33 WSST 2025","Checbox test","Checkbox.spec.ts","",""
+"","10705","handle dropdown","MobileChrome","Mon Nov 03 19:34:34 WSST 2025","failed","Mon Nov 03 19:34:44 WSST 2025","Checbox test","Checkbox.spec.ts","",""
+"","8692","test radio button","chromium","Mon Nov 03 19:34:05 WSST 2025","passed","Mon Nov 03 19:34:13 WSST 2025","Checbox test","Checkbox.spec.ts","",""
+"","11269","Checkbox action and verify","chromium","Mon Nov 03 19:34:05 WSST 2025","passed","Mon Nov 03 19:34:16 WSST 2025","Checbox test","Checkbox.spec.ts","",""
+"","10428","test radio button","MobileChrome","Mon Nov 03 19:34:24 WSST 2025","passed","Mon Nov 03 19:34:34 WSST 2025","Checbox test","Checkbox.spec.ts","",""
